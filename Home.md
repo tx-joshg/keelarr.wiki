@@ -64,5 +64,5 @@ See [[Troubleshooting]] and the
 [platform table](https://github.com/tx-joshg/keelarr/blob/main/docs/testing.md#platforms).
 
 If you run it somewhere new, a report that it *worked* helps as much as a bug
-report — [issue #1](https://github.comty/tx-joshg/keelarr/issues/1) for Linux,
+report — [issue #1](https://github.com/tx-joshg/keelarr/issues/1) for Linux,
 [issue #2](https://github.com/tx-joshg/keelarr/issues/2) for arm64.
