@@ -16,6 +16,8 @@ values**. Nothing is written.
 Containers it does not recognise are listed as **Unsupported** rather than
 adopted hopefully. That is the point of showing you the list.
 
+![The adoption scan listing existing containers and what each was recognised as](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/adoption.png)
+
 ## 2. Preview the managed draft
 
 **Preview Draft** on a recognised container shows the `compose.yml` Keelarr would
@@ -33,6 +35,8 @@ This matters because an imported service is usually not shaped like a catalog
 default. A Radarr keeping `/config` in a named volume must keep using that
 volume, not a fresh bind path — otherwise it comes back empty with its database
 still sitting in the orphaned volume.
+
+![A generated managed draft, showing the compose file and an env key count](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/adoption-draft.png)
 
 ## 3. Generate the draft
 

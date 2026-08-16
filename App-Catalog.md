@@ -3,6 +3,8 @@
 Twelve apps. Keelarr installs any of them, and wires the ones that have a
 documented API for it.
 
+![The stack dashboard listing managed apps with version, port and health](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/dashboard.png)
+
 | App | Port | Image | What it does |
 | --- | --- | --- | --- |
 | **Prowlarr** | 9696 | `lscr.io/linuxserver/prowlarr` | Manages indexers centrally and syncs them into the other apps |

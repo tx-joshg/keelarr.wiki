@@ -13,6 +13,8 @@ the work.
 | Subtitles | Bazarr → Radarr, Sonarr |
 | Library folders | A root folder in each Arr, created on the host path behind the container path |
 
+![The stack wiring panel: connections confirmed, and what still needs the operator](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/stack-check.png)
+
 ## Addresses are resolved per source, not globally
 
 This is the part that is easy to get wrong by hand.

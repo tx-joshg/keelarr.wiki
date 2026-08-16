@@ -8,6 +8,8 @@ This wiki is the long-form documentation. The
 [docs/testing.md](https://github.com/tx-joshg/keelarr/blob/main/docs/testing.md)
 is the record of what has actually been proven and on which host.
 
+![The Keelarr dashboard](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/dashboard.png)
+
 ## Start here
 
 | Page | For |

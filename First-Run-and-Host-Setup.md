@@ -28,6 +28,8 @@ Two adapters exist today:
 and status, and you can click a different profile to apply its defaults instead.
 Nothing is written until you save.
 
+![Host detection scoring two profiles, with per-field confidence](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/host-detection.png)
+
 Synology, Unraid and TrueNAS have no adapter and fall back to generic detection.
 Nobody has reported what that produces on those systems — see
 [docs/host-support.md](https://github.com/tx-joshg/keelarr/blob/main/docs/host-support.md).

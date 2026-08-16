@@ -3,6 +3,11 @@
 Install, upgrade, roll back, remove, reinstall. Everything slow runs as a job
 with declared steps you can watch.
 
+![The per-service action menu, with unavailable actions greyed out](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/service-actions.png)
+
+Actions that cannot apply are disabled rather than hidden — Install is greyed
+because the app is installed, Downgrade because no previous image was recorded.
+
 ## Versions
 
 Keelarr reads each service's version from the **image labels**, not the tag. A
@@ -92,6 +97,8 @@ The dialog tells you which apps still hold a reference to the one you are
 removing — Prowlarr's sync, Bazarr's link — because those references survive the
 removal and turn into leftovers the wiring check will report.
 
+![The removal dialog: what is always removed, what is optional, and what is never touched](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/removal-dialog.png)
+
 Removing the last service leaves an **empty stack**, not a repopulated default
 list. The default selection exists for a first run; after a deliberate removal
 it would just put apps back that you removed.
@@ -125,3 +132,6 @@ Two rules the job registry holds to:
 Jobs survive a controller restart. One interrupted mid-flight is reported as
 interrupted with an accurate step list, and the in-app revert can recover from
 that state.
+
+![The activity feed, showing each operation and the command behind it](https://raw.githubusercontent.com/tx-joshg/keelarr/main/docs/images/activity.png)
+
